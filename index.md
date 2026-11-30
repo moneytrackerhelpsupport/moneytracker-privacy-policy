@@ -1,5 +1,5 @@
 MONEYTRACKER – Privacy Policy
-Effective date: [Add publication date]
+Effective date: 1 December 2026
 Developer: Guru Studios
 Contact email: moneytracker.helpsupport@gmail.com
 1. Introduction
